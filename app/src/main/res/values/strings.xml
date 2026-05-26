@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="app_name">GoBiems</string>
+
+    <string name="welcome">Selamat Datang di GoBiems</string>
+    <string name="tagline">Nebeng Aman Bareng Mahasiswa UBM</string>
+
+    <string name="nama_lengkap">Nama Lengkap</string>
+    <string name="nim">NIM</string>
+    <string name="jurusan">Jurusan</string>
+    <string name="email">Email Student UBM</string>
+    <string name="password">Password</string>
+
+    <string name="login_driver">Login sebagai Driver</string>
+    <string name="login_penumpang">Login sebagai Penumpang</string>
+
+    <string name="dashboard_driver">Dashboard Driver</string>
+    <string name="trip_aktif">Trip Aktif</string>
+    <string name="buka_trip">+ Buka Trip Baru</string>
+
+    <string name="cari_tebengan">Cari Tebengan</string>
+    <string name="detail_perjalanan">Detail Perjalanan</string>
+    <string name="booking_sekarang">Booking Sekarang</string>
+
+    <string name="pembayaran">Pembayaran</string>
+    <string name="cash_driver">Cash ke Driver</string>
+    <string name="transfer_bank">Transfer Bank</string>
+    <string name="ewallet">E-Wallet</string>
+    <string name="konfirmasi_pembayaran">Konfirmasi Pembayaran</string>
+
+    <string name="booking_berhasil">Booking Berhasil</string>
+    <string name="chat_driver">Chat Driver</string>
+
+    <string name="detail_kendaraan">Detail Kendaraan</string>
+    <string name="simpan_kendaraan">Simpan Data Kendaraan</string>
+
+    <string name="profile">Profile</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="logout">Logout</string>
+
+</resources>
